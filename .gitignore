@@ -1,0 +1,51 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Local credentials and tooling
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+/.github/modernize/
+Thumbs.db
+.DS_Store
+*.log
+
+# Local checkpoints and exports
+*.pt
+*.pth
+*.engine
+*.onnx
+*.onnx.data
+*.cache
+/runs/
+/datasets/
+
+# Keep camera footage and generated captures local
+/hasil_deteksi/
+/videos/
+/video-uji/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.jpg
+*.jpeg
+!/assets/excess-riders.jpg
+!/assets/no-helmet.jpg
+
+# Local copy prepared for upload
+/motorcycle-safety-monitor/
